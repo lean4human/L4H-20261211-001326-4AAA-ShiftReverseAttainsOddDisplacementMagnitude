@@ -24,6 +24,30 @@
           "value": "若答案为是，对任一适用的奇指数，只需比较至多为字母数一半的候选置换，即可确定全局最大幅度。"
         }
       },
+      "review": {
+        "boundary_cases": "Size one has zero score and an empty parameter interval. Size two is included and has only zero scores for odd powers. The exponent range begins at three, since the first power sums to zero.",
+        "correspondence": {
+          "conclusion": "There is an admitted parameter and its shift-and-reverse permutation whose absolute signed score is at least the absolute signed score of every permutation of that size.",
+          "correspondence": "Both maxima are over finite nonempty sets. Since each candidate belongs to the full group, a candidate dominating all permutations is equivalent to equality of the two maxima.",
+          "definitions": "The signed displacement sum is defined on page 1. The parameter interval and shift-and-reverse permutation are given in equation (3) on page 6. Subtracting one from both indices and images preserves every displacement.",
+          "hypotheses": "The size is an integer at least two and the exponent is an odd integer at least three. Natural numbers with the specified bounds and parity encode precisely these domains.",
+          "reviewer": "site-review-FcvDPqFb-aecfLnCb9OlYXWdFo2QgEPa1uTWg-gJFr4",
+          "scope": "The target covers the general odd-exponent candidate attainment question in Section 3.3. The cubic exact value and maximizer classification in Section 3.1 and the fifth-power instance discussed in Section 3.2 have separate literature positions.",
+          "source_statement": "Pain, Integers 26 (2026), A125, page 9, Section 3.3, final paragraph and displayed candidate for the global maximum magnitude, with the call for a rigorous odd-power formula on page 10."
+        },
+        "dependencies": "The target imports Mathlib and represents the score and family directly. The proof obligation is a single admitted witness for every size and exponent that dominates all permutation magnitudes.",
+        "domains": "Natural numbers with the given bounds represent positive integral sizes and exponents. Permutations of Fin n correspond to one-based permutations, and the score is integer-valued.",
+        "evidence": {
+          "audit_sha256": "d7d38f73acf959ac01b9d8f8c06efdb178675cd33ae6826d0ba7f35577e371cb",
+          "owner_pull_request": 1,
+          "proposal_sha256": "4d51aa4cdb8ecd1e426cc884abd4da4be50ebb9e1a9483a9e82afcd15c2397a7"
+        },
+        "nonvacuity": "Parameter one is admitted at every allowed size. The two blocks map bijectively to complementary image intervals, and the identity ensures the full permutation set is nonempty.",
+        "preparer": "site-publication-2cff085a053df2506e06cec766d3a79e9f340cd1",
+        "reviewer": "site-review-FcvDPqFb-aecfLnCb9OlYXWdFo2QgEPa1uTWg-gJFr4",
+        "source_sha256": "88808dbbcef5a2f478a0f46710fcac4e084d184900f46f2f0d3c0db5594b5585",
+        "target_digest": "5260b257ccba23fe54f8564a1fd6bdcb8b9bd75279e19bec54ca4fb35e09df3a"
+      },
       "source": {
         "authors": [
           "Jean-Christophe Pain"
@@ -34,7 +58,7 @@
         "revision": "2cff085a053df2506e06cec766d3a79e9f340cd1",
         "sha256": "88808dbbcef5a2f478a0f46710fcac4e084d184900f46f2f0d3c0db5594b5585"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "5260b257ccba23fe54f8564a1fd6bdcb8b9bd75279e19bec54ca4fb35e09df3a"
     }
   }
