@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Size two and exponent three are included. Size one has zero score and no admissible parameter. The first power has zero signed sum.",
+      "clause": "domain",
+      "conclusion": "For each admitted pair the hypotheses entail the complete candidate attainment obligation.",
+      "definitions": "Natural numbers with the lower bounds encode precisely these positive integer sizes and exponents.",
+      "dependencies": "Natural number order and parity express the domain conditions in the target.",
+      "hypotheses": "The size bound ensures a nonempty parameter range and the exponent bound and oddness retain the question in Section 4.",
+      "nonvacuity": "Size two and exponent three satisfy all assumptions, and each admitted size permits parameter one.",
+      "quantifiers": "Every integral size at least two and every odd integral exponent at least three are universally quantified before choosing a candidate.",
+      "scope_and_credit": "Page 10 explicitly singles out odd powers at least three. Section 3.3 uses the parameter interval from equation (3).",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The identity has zero score. For two letters any nonzero displacement pair consists of opposite numbers and cancels under odd powers.",
+      "clause": "signed-displacement-score",
+      "conclusion": "The finite sum covers every index and yields exactly the signed displacement sum in the introduction.",
+      "definitions": "One-based permutations correspond bijectively to permutations of Fin n by subtracting one from indices and images.",
+      "dependencies": "The finite sum over all Fin n indices and ordinary integer powers provide the score definition.",
+      "hypotheses": "Integer subtraction precedes exponentiation, retaining the signs of negative displacements under odd powers.",
+      "nonvacuity": "The identity permutation exists for each size, ensuring the score domain is nonempty.",
+      "quantifiers": "The score is defined for every permutation of the quantified size and for the already quantified exponent.",
+      "scope_and_credit": "The score is directly from Pain’s introduction on page 1, with a common shift of indices and images that preserves differences.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Size two has only parameter one. For odd sizes natural number division gives the required lower integer half.",
+      "clause": "admissible-candidate-parameter",
+      "conclusion": "The witness must have an admissible parameter and belong to the family by the subsequent pointwise condition.",
+      "definitions": "Natural number division by two expresses the floor of half the size, with lower bound one.",
+      "dependencies": "The natural number order, division and finite permutation type express the parameter and witness.",
+      "hypotheses": "Both bounds hold together and the witness is an actual permutation of the finite set.",
+      "nonvacuity": "Parameter one is admitted for every size at least two, giving a finite nonempty candidate parameter set.",
+      "quantifiers": "The number s and its permutation witness are chosen after the size and exponent are known.",
+      "scope_and_credit": "The interval is exactly the one in equation (3) on page 6 and the candidate maximum on page 9.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first block ends at zero-based index n minus s minus one. The following index starts the reversed block and the final index maps to zero.",
+      "clause": "pointwise-shift-and-reverse",
+      "conclusion": "The first block maps increasingly to images starting at s in zero-based notation. The final block maps decreasingly onto the smaller images.",
+      "definitions": "Writing the one-based index as one plus its zero-based value and decreasing the image by one gives index plus s in the first branch and n minus one minus the index in the second.",
+      "dependencies": "Fin n supplies finite index and image bounds, Equiv.Perm enforces bijectivity and the conditional implements the cases.",
+      "hypotheses": "The parameter bounds make both blocks valid and natural subtraction in the second branch agree with integer subtraction.",
+      "nonvacuity": "The disjoint image blocks cover all indices once, so every admitted parameter determines a valid permutation.",
+      "quantifiers": "The chosen permutation must have the indicated image at every index in the finite domain.",
+      "scope_and_credit": "Pain’s equation (3) on page 6 and the repeated definition on page 10 specify both branches in full.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For size two all odd-power scores vanish and parameter one gives a witness. Size one is excluded because its parameter range is empty.",
+      "clause": "global-maximum-magnitude",
+      "conclusion": "A candidate dominating every permutation gives equality of the maxima because the family is contained in the group. Conversely equality ensures that a maximizing family member dominates the full group.",
+      "definitions": "The absolute value applies to the whole signed integer sum. The candidates are the finite family determined by admissible parameters.",
+      "dependencies": "The target requires an actual dominating witness with integer absolute values and comparison. The finite maximum argument gives equivalence of the statements.",
+      "hypotheses": "The preceding bounds and pointwise formula enforce membership in the family, and each candidate is an element of the full permutation group.",
+      "nonvacuity": "The full permutation set contains the identity and the family is nonempty since parameter one defines a permutation. Both finite maxima exist.",
+      "quantifiers": "For every admitted size and exponent one candidate must dominate the magnitude of every permutation, including itself.",
+      "scope_and_credit": "Section 3.3 proposes the candidate maximum magnitude and Section 4 asks for a rigorous odd-power formula. The equality formulates the candidate attainment subquestion, with the complete answer absent from the supplied evidence.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4d51aa4cdb8ecd1e426cc884abd4da4be50ebb9e1a9483a9e82afcd15c2397a7",
+  "repository": "lean4human/L4H-20261211-001326-4AAA-ShiftReverseAttainsOddDisplacementMagnitude",
+  "reviewer_operation": "site-review-FcvDPqFb-aecfLnCb9OlYXWdFo2QgEPa1uTWg-gJFr4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen statement defines the score of the introduction, the full shift-and-reverse permutation and its interval from equation (3), and asks the global-reach question suggested by the displayed candidate magnitude in Section 3.3. Section 4 specifies odd exponents of at least three. Every hypothesis, both branches and the conclusion are covered by the anchored clauses. The zero-based Lean permutation represents exactly the one-based formula. Integer subtraction preserves signs before powers, and the global comparison is equivalent to equality of finite maxima. The frozen assumptions explain the singleton exclusion. This is the explicit candidate-attainment subquestion of Pain’s proposed general formula. Authorship is Jean-Christophe Pain. The supplied cubic theorem establishes the cubic instance only.",
+  "source_digest": "88808dbbcef5a2f478a0f46710fcac4e084d184900f46f2f0d3c0db5594b5585",
+  "target_id": "proposition"
+}
