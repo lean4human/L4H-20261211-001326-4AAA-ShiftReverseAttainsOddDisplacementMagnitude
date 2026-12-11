@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-001326-4AAA-ShiftReverseAttainsOddDisplacementMagnitude",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $n\\ge 2$ be an integer and let $q\\ge 3$ be an odd integer. Write $S_n$ for the group of permutations of $\\{1,\\ldots,n\\}$ and define the signed displacement sum by\n\n$$F_{q,n}(\\sigma)=\\sum_{k=1}^{n}(k-\\sigma(k))^q.$$\n\nFor each integer $s$ with $1\\le s\\le\\lfloor n/2\\rfloor$, define the shift-and-reverse permutation by\n\n$$\n\\sigma_{n,s}(k)=\n\\begin{cases}\nk+s, & 1\\le k\\le n-s,\\\\\ns+1-\\bigl(k-(n-s)\\bigr), & n-s+1\\le k\\le n.\n\\end{cases}\n$$\n\nDoes the following equality hold for every such $n$ and $q$?\n\n$$\n\\max_{\\sigma\\in S_n}\\left|F_{q,n}(\\sigma)\\right|\n=\n\\max_{1\\le s\\le\\lfloor n/2\\rfloor}\\left|F_{q,n}(\\sigma_{n,s})\\right|.\n$$",
+          "title": "Do shift-and-reverse permutations attain the maximum magnitude of odd-power displacement sums?",
+          "value": "An affirmative answer would determine the global magnitude by comparing at most half as many candidate permutations as there are letters, for every odd exponent in scope."
+        },
+        "zh": {
+          "statement": "设 $n\\ge 2$ 为整数，$q\\ge 3$ 为奇整数。以 $S_n$ 表示 $\\{1,\\ldots,n\\}$ 上的置换群，定义有符号位移和\n\n$$F_{q,n}(\\sigma)=\\sum_{k=1}^{n}(k-\\sigma(k))^q.$$\n\n对每个满足 $1\\le s\\le\\lfloor n/2\\rfloor$ 的整数 $s$，定义平移反转置换\n\n$$\n\\sigma_{n,s}(k)=\n\\begin{cases}\nk+s, & 1\\le k\\le n-s,\\\\\ns+1-\\bigl(k-(n-s)\\bigr), & n-s+1\\le k\\le n.\n\\end{cases}\n$$\n\n对所有这样的 $n$ 和 $q$，下列等式是否成立？\n\n$$\n\\max_{\\sigma\\in S_n}\\left|F_{q,n}(\\sigma)\\right|\n=\n\\max_{1\\le s\\le\\lfloor n/2\\rfloor}\\left|F_{q,n}(\\sigma_{n,s})\\right|.\n$$",
+          "title": "平移反转置换能否达到奇次位移和的最大幅度？",
+          "value": "若答案为是，对任一适用的奇指数，只需比较至多为字母数一半的候选置换，即可确定全局最大幅度。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Jean-Christophe Pain"
+        ],
+        "locator": "Section 3.3, page 9, final paragraph and displayed maximum magnitude. The score is defined in the introduction on page 1 and the permutation in equation (3) on page 6. The conclusion on page 10 calls for a rigorous general formula for odd powers.",
+        "path": "README.md",
+        "prior_credit": "Jean-Christophe Pain defined the signed displacement sum and the shift-and-reverse family and proposed maximizing the magnitude over this family for odd powers.",
+        "revision": "2cff085a053df2506e06cec766d3a79e9f340cd1",
+        "sha256": "88808dbbcef5a2f478a0f46710fcac4e084d184900f46f2f0d3c0db5594b5585"
+      },
+      "state": "preparing",
+      "target_digest": "5260b257ccba23fe54f8564a1fd6bdcb8b9bd75279e19bec54ca4fb35e09df3a"
+    }
+  }
 }
